@@ -1,0 +1,283 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="DA-09" name="DA-09 Invitación y consentimiento">
+    <mxGraphModel page="1" pageWidth="1500" pageHeight="1800" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="DA-09 — Invitación y consentimiento" style="text;html=1;fontSize=23;fontStyle=1;align=left;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="15" width="1400" height="45" />
+        </mxCell>
+        <mxCell id="trace" value="CU-EQ-05 a 08, 10, 16 | HU-EQ-02/03 | RF-EQ-01/02/06; RF-US-04; CA-21/25" style="text;html=1;whiteSpace=wrap;align=left;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="65" width="1400" height="65" />
+        </mxCell>
+        <mxCell id="i" value="" style="ellipse;fillColor=#222222;strokeColor=#222222;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="445" y="150" width="30" height="30" />
+        </mxCell>
+        <mxCell id="a" value="Creador: solicitar enlace sin datos del amigo; nueva invitación para reincorporar" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="210" width="260" height="76" />
+        </mxCell>
+        <mxCell id="b" value="Sistema: ¿equipo propio y con vacantes?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="320" width="260" height="76" />
+        </mxCell>
+        <mxCell id="c" value="Sistema: generar token privado de un uso, 7 días; sin reservar cupo" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="430" width="260" height="76" />
+        </mxCell>
+        <mxCell id="d" value="Creador: compartir enlace manualmente" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="540" width="260" height="76" />
+        </mxCell>
+        <mxCell id="e" value="Sistema: ¿token pendiente, vigente y equipo activo?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="650" width="260" height="76" />
+        </mxCell>
+        <mxCell id="f" value="Destinatario: ¿aceptar o rechazar?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="760" width="260" height="76" />
+        </mxCell>
+        <mxCell id="g" value="Sistema: registrar rechazo sin datos personales" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="700" y="760" width="260" height="76" />
+        </mxCell>
+        <mxCell id="h" value="Destinatario: sesión o nombre, teléfono y declaración 18+; consentimiento explícito" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="870" width="260" height="76" />
+        </mxCell>
+        <mxCell id="j" value="Sistema: ¿consentimiento otorgado?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="980" width="260" height="76" />
+        </mxCell>
+        <mxCell id="k" value="Sistema: bloquear recursos; revalidar token, identidad, duplicados y capacidad de modalidad vigente" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="1090" width="260" height="76" />
+        </mxCell>
+        <mxCell id="l" value="¿Validación correcta?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="1200" width="260" height="76" />
+        </mxCell>
+        <mxCell id="m" value="Sistema: registrar consentimiento y membresía; consumir token en transacción" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="1310" width="260" height="76" />
+        </mxCell>
+        <mxCell id="n" value="Informar: invitado debe registrarse y acreditar titularidad para gestionar membresía" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="1420" width="260" height="76" />
+        </mxCell>
+        <mxCell id="x" value="Denegar / informar; sin membresía ni datos nuevos sin consentimiento" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="980" width="260" height="76" />
+        </mxCell>
+        <mxCell id="y" value="Revertir e informar. Sin cupo: mantener token pendiente hasta vencer. No fusionar identidad sin prueba de titularidad" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="700" y="1200" width="260" height="100" />
+        </mxCell>
+        <mxCell id="z" value="Creador: revocar enlace pendiente o eliminar equipo; invalidar atómicamente" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1030" y="540" width="260" height="76" />
+        </mxCell>
+        <mxCell id="note" value="DEQ-01/02/03: sin cupo, reintentar hasta vencimiento original; reducción de modalidad conserva invitaciones pendientes. Reincorporación exige nueva invitación y nuevo consentimiento. Derechos de privacidad sin registro." style="shape=note;whiteSpace=wrap;html=1;fillColor=#fff2cc;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1030" y="1090" width="300" height="200" />
+        </mxCell>
+        <mxCell id="end" value="" style="ellipse;shape=doubleEllipse;fillColor=#222222;strokeColor=#222222;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="445" y="1550" width="30" height="30" />
+        </mxCell>
+        <mxCell id="e0" value="" edge="1" parent="1" source="i" target="a" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e1" value="" edge="1" parent="1" source="a" target="b" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2" value="Sí" edge="1" parent="1" source="b" target="c" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e3" value="No" edge="1" parent="1" source="b" target="x" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e4" value="" edge="1" parent="1" source="c" target="d" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e5" value="" edge="1" parent="1" source="d" target="e" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e6" value="Revocación / eliminación" edge="1" parent="1" source="d" target="z" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e7" value="" edge="1" parent="1" source="z" target="end" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e8" value="Sí" edge="1" parent="1" source="e" target="f" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e9" value="No" edge="1" parent="1" source="e" target="x" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e10" value="Rechazar" edge="1" parent="1" source="f" target="g" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e11" value="" edge="1" parent="1" source="g" target="end" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e12" value="Aceptar" edge="1" parent="1" source="f" target="h" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e13" value="" edge="1" parent="1" source="h" target="j" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e14" value="Sí" edge="1" parent="1" source="j" target="k" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e15" value="No" edge="1" parent="1" source="j" target="x" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e16" value="" edge="1" parent="1" source="k" target="l" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e17" value="Sí" edge="1" parent="1" source="l" target="m" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e18" value="No" edge="1" parent="1" source="l" target="y" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e19" value="" edge="1" parent="1" source="m" target="n" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e20" value="" edge="1" parent="1" source="n" target="end" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e21" value="" edge="1" parent="1" source="x" target="end" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e22" value="" edge="1" parent="1" source="y" target="end" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="DA-10" name="DA-10 Solicitud y aceptación grupal">
+    <mxGraphModel page="1" pageWidth="1500" pageHeight="1800" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="DA-10 — Solicitud y aceptación grupal" style="text;html=1;fontSize=23;fontStyle=1;align=left;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="15" width="1400" height="45" />
+        </mxCell>
+        <mxCell id="trace" value="CU-EQ-11 a 15; CU-PA-10/13/14 | HU-EQ-04/05 | RF-EQ-03/04/05; CA-04/24" style="text;html=1;whiteSpace=wrap;align=left;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="65" width="1400" height="65" />
+        </mxCell>
+        <mxCell id="i" value="" style="ellipse;fillColor=#222222;strokeColor=#222222;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="445" y="150" width="30" height="30" />
+        </mxCell>
+        <mxCell id="a" value="Creador registrado: seleccionar equipo propio y subconjunto activo, incluido él mismo" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="210" width="260" height="76" />
+        </mxCell>
+        <mxCell id="b" value="Sistema: ¿modalidad, convocatoria, tamaño e identidad válidos?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="320" width="260" height="76" />
+        </mxCell>
+        <mxCell id="c" value="¿Incorporación directa a partido propio?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="430" width="260" height="76" />
+        </mxCell>
+        <mxCell id="d" value="Sistema: validar partido abierto, duplicados, rechazos, expulsiones de cada integrante y horarios conocidos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="540" width="260" height="76" />
+        </mxCell>
+        <mxCell id="e" value="¿Solicitud admisible?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="650" width="260" height="76" />
+        </mxCell>
+        <mxCell id="f" value="Sistema: guardar solicitud pendiente y copia independiente; no reservar cupos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="760" width="260" height="76" />
+        </mxCell>
+        <mxCell id="g" value="Organizador: consultar composición y reputación permitida" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="870" width="260" height="76" />
+        </mxCell>
+        <mxCell id="h" value="¿Aceptar, rechazar o retirar?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="980" width="260" height="76" />
+        </mxCell>
+        <mxCell id="r" value="Sistema: registrar rechazo grupal; no repetir grupo; individuales permitidas si elegibles" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="700" y="980" width="260" height="76" />
+        </mxCell>
+        <mxCell id="w" value="Solicitante: retirar pendiente; nueva solicitud válida permitida" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1030" y="980" width="260" height="76" />
+        </mxCell>
+        <mxCell id="j" value="Sistema: bloquear partido y jugadores; revalidar estado, solicitud, cupos, horarios, identidad y expulsiones" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="1090" width="260" height="76" />
+        </mxCell>
+        <mxCell id="k" value="¿Todos elegibles y capacidad suficiente?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="1200" width="260" height="76" />
+        </mxCell>
+        <mxCell id="l" value="Sistema: confirmar todos y guardar composición; asignar equipos sin separar rival completo" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="1310" width="260" height="76" />
+        </mxCell>
+        <mxCell id="m" value="Confirmar transacción y notificar" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="1420" width="260" height="76" />
+        </mxCell>
+        <mxCell id="x" value="Denegar solicitud completa; informar. Si incluye expulsado, permitir otra composición elegible sin otros bloqueos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="650" width="260" height="100" />
+        </mxCell>
+        <mxCell id="y" value="Revertir toda incorporación. Si incluye expulsado, no aceptar grupo; nueva composición elegible si no hay otro bloqueo. Otros conflictos: pendiente si vigente" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="700" y="1200" width="260" height="100" />
+        </mxCell>
+        <mxCell id="note" value="DEQ-04: ningún expulsado puede incorporarse por vía grupal. No repetir grupo rechazado; nueva composición elegible si no hay otro bloqueo. Rival completo: cantidad exacta. Copia histórica independiente; notificar cambios del partido y conservar pendientes." style="shape=note;whiteSpace=wrap;html=1;fillColor=#fff2cc;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1030" y="760" width="300" height="200" />
+        </mxCell>
+        <mxCell id="end" value="" style="ellipse;shape=doubleEllipse;fillColor=#222222;strokeColor=#222222;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="445" y="1550" width="30" height="30" />
+        </mxCell>
+        <mxCell id="e0" value="" edge="1" parent="1" source="i" target="a" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e1" value="" edge="1" parent="1" source="a" target="b" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2" value="Sí" edge="1" parent="1" source="b" target="c" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e3" value="No" edge="1" parent="1" source="b" target="x" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e4" value="Sí: no duplicar organizador" edge="1" parent="1" source="c" target="j" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e5" value="No" edge="1" parent="1" source="c" target="d" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e6" value="" edge="1" parent="1" source="d" target="e" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e7" value="Sí" edge="1" parent="1" source="e" target="f" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e8" value="No" edge="1" parent="1" source="e" target="x" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e9" value="" edge="1" parent="1" source="f" target="g" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e10" value="" edge="1" parent="1" source="g" target="h" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e11" value="Rechazar" edge="1" parent="1" source="h" target="r" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e12" value="Retiro por solicitante" edge="1" parent="1" source="h" target="w" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e13" value="Aceptar" edge="1" parent="1" source="h" target="j" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e14" value="" edge="1" parent="1" source="j" target="k" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e15" value="Sí" edge="1" parent="1" source="k" target="l" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e16" value="No" edge="1" parent="1" source="k" target="y" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e17" value="" edge="1" parent="1" source="l" target="m" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e18" value="" edge="1" parent="1" source="m" target="end" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e19" value="" edge="1" parent="1" source="r" target="end" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e20" value="" edge="1" parent="1" source="w" target="end" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e21" value="" edge="1" parent="1" source="x" target="end" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e22" value="" edge="1" parent="1" source="y" target="end" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
