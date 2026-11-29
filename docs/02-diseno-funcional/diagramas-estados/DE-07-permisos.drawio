@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<mxfile host="app.diagrams.net">
+<mxfile host="app.diagrams.net" modified="2026-11-29T00:00:00Z">
   <diagram name="DE-09 Asignación administrativa" id="DE-09">
     <mxGraphModel page="1" pageWidth="1500" pageHeight="2400" grid="1" gridSize="10">
       <root>
@@ -59,7 +59,7 @@
         <mxCell id="note" value="Trazabilidad: CU-PE-04/05/06/07/08/09/12/14; HU-PE-02/03; RF-PE-01/02; CA-30/31. Rechazo y vencimiento son resultados conceptuales, no estados persistidos decididos. Temporal vencida no activa permiso; regeneración invalida anterior. Invitación vencida o rechazada: cerrar y conservar historial; gestor puede emitir nueva asignación/invitación, sin reactivar la anterior. Reasignar crea otra asignación pendiente. Revocación no elimina cuenta ni reservas. Sin activos suspender nuevas solicitudes; conservar pendientes hasta resolución o vencimiento. DPE-05: toda transición sensible requiere auditoría en la misma transacción; si falla, permanece el estado anterior y se permite reintentar. DPE-06: impedir baja del único gestor sin continuidad segura; regla de cuenta, no estado de asignación." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;align=left;spacing=12;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="1020" y="40" width="430" height="680" />
         </mxCell>
-      </root>
+      <mxCell id="consolidacion-v22" value="Documento Maestro v2.2 · ECU v2.2 · HU v1.1 · UML v1.1 | CU-PE-16; CA-48/49" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=left;spacing=10;" vertex="1" parent="1"><mxGeometry x="40" y="983" width="1050" height="100" as="geometry" /></mxCell></root>
     </mxGraphModel>
   </diagram>
 </mxfile>

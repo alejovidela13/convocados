@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<mxfile host="app.diagrams.net">
+<mxfile host="app.diagrams.net" modified="2026-11-29T00:00:00Z">
   <diagram id="DA-13" name="DA-13 Importación del catálogo JSON">
     <mxGraphModel page="1" pageWidth="1500" pageHeight="2400" grid="1" gridSize="10">
       <root>
@@ -143,7 +143,7 @@
         <mxCell id="review-note" value="Coincidencias ambiguas" style="edgeStyle=orthogonalEdgeStyle;dashed=1;html=1;endArrow=open;" edge="1" parent="1" source="g" target="review">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-      </root>
+      <mxCell id="consolidacion-v22" value="Documento Maestro v2.2 · ECU v2.2 · HU v1.1 · UML v1.1 | CA-43" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=left;spacing=10;" vertex="1" parent="1"><mxGeometry x="40" y="2015" width="1050" height="100" as="geometry" /></mxCell></root>
     </mxGraphModel>
   </diagram>
 </mxfile>

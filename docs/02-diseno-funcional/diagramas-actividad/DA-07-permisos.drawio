@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<mxfile host="app.diagrams.net">
+<mxfile host="app.diagrams.net" modified="2026-11-29T00:00:00Z">
   <diagram name="DA-18 Asignación, activación y revocación" id="DA-18">
     <mxGraphModel page="1" pageWidth="1500" pageHeight="2400" grid="1" gridSize="10">
       <root>
@@ -161,7 +161,7 @@
         <mxCell id="fail_end" value="Sin cambios de esa operación" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="fail" target="z">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        </root>
+        <mxCell id="consolidacion-v22" value="Documento Maestro v2.2 · ECU v2.2 · HU v1.1 · UML v1.1 | CU-PE-16; CA-48/49/50" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=left;spacing=10;" vertex="1" parent="1"><mxGeometry x="40" y="1883" width="1050" height="100" as="geometry" /></mxCell></root>
     </mxGraphModel>
   </diagram>
 </mxfile>
