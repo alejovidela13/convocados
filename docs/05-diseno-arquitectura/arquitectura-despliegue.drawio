@@ -1,0 +1,175 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram id="ad01" name="AD-01 Desarrollo local">
+    <mxGraphModel dx="1400" dy="1000" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1600" pageHeight="1100">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b&gt;CONVOCADOS | Desarrollo local&lt;/b&gt;&lt;br&gt;AD-01 · v0.2 · Diseño para revisión" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#ffffff;fontColor=#172b4d;fontSize=15;spacing=8;fontSize=24;align=left;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="20" width="1500" height="65" />
+        </mxCell>
+        <mxCell id="boundary" value="&lt;b&gt;EQUIPO LOCAL · Windows&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1f5f9;strokeColor=#64748b;fontColor=#172b4d;fontSize=15;spacing=8;verticalAlign=top;align=left;dashed=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="220" width="1000" height="630" />
+        </mxCell>
+        <mxCell id="browser" value="&lt;b&gt;Navegador web&lt;/b&gt;&lt;br&gt;HTML / CSS / JS · Leaflet" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="105" width="380" height="75" />
+        </mxCell>
+        <mxCell id="entry" value="&lt;b&gt;VS Code · Git · Go CLI&lt;/b&gt;&lt;br&gt;Ejecución y depuración local" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="280" width="380" height="85" />
+        </mxCell>
+        <mxCell id="app" value="&lt;b&gt;Aplicación Go · monolito modular&lt;/b&gt;&lt;br&gt;HTTP / API REST · servicios · repositorios&lt;br&gt;Jobs internos (propuesta)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="440" width="380" height="110" />
+        </mxCell>
+        <mxCell id="db" value="&lt;b&gt;MySQL 8.4 LTS · InnoDB&lt;/b&gt;&lt;br&gt;Instancia local · base de desarrollo" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="650" width="380" height="90" />
+        </mxCell>
+        <mxCell id="config" value="&lt;b&gt;Configuración y secretos&lt;/b&gt;&lt;br&gt;.env local excluido de Git&lt;br&gt;Claves API · BD · cifrado TOTP" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="65" y="440" width="245" height="110" />
+        </mxCell>
+        <mxCell id="ops" value="&lt;b&gt;Herramientas locales&lt;/b&gt;&lt;br&gt;Workbench · migraciones&lt;br&gt;Catálogo JSON inicial" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="65" y="650" width="245" height="110" />
+        </mxCell>
+        <mxCell id="git" value="&lt;b&gt;GitHub&lt;/b&gt;&lt;br&gt;Repositorio · commit / push" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e2e8f0;strokeColor=#64748b;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="65" y="280" width="245" height="85" />
+        </mxCell>
+        <mxCell id="google" value="&lt;b&gt;Google OIDC&lt;/b&gt;&lt;br&gt;Identidad · HTTPS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e2e8f0;strokeColor=#64748b;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1130" y="280" width="390" height="85" />
+        </mxCell>
+        <mxCell id="brevo" value="&lt;b&gt;Brevo REST&lt;/b&gt;&lt;br&gt;Correo transaccional · HTTPS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e2e8f0;strokeColor=#64748b;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1130" y="410" width="390" height="85" />
+        </mxCell>
+        <mxCell id="weather" value="&lt;b&gt;Open-Meteo&lt;/b&gt;&lt;br&gt;Pronóstico · HTTPS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e2e8f0;strokeColor=#64748b;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1130" y="540" width="390" height="85" />
+        </mxCell>
+        <mxCell id="osm" value="&lt;b&gt;OpenStreetMap&lt;/b&gt;&lt;br&gt;Teselas desde navegador · atribución" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e2e8f0;strokeColor=#64748b;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1130" y="105" width="390" height="75" />
+        </mxCell>
+        <mxCell id="wa" value="&lt;b&gt;WhatsApp&lt;/b&gt;&lt;br&gt;Enlaces y recordatorios manuales&lt;br&gt;Sin API de envío automático" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e2e8f0;strokeColor=#64748b;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1130" y="700" width="390" height="100" />
+        </mxCell>
+        <mxCell id="note" value="&lt;b&gt;Alcance y pendientes&lt;/b&gt;&lt;br&gt;Datos ficticios para pruebas. No compartir secretos ni datos reales. El acceso local no sustituye las pruebas HTTPS de producción.&lt;br&gt;Validación relacional diferida a implementación. No representa infraestructura ya desplegada." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#94a3b8;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="900" width="1480" height="100" />
+        </mxCell>
+        <mxCell id="e1" value="HTTP localhost" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=13;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="browser" target="app">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2" value="go run / build" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=13;" edge="1" parent="1" source="entry" target="app">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e3" value="SQL / database/sql" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=13;" edge="1" parent="1" source="app" target="db">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e4" value="configuración" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=13;" edge="1" parent="1" source="config" target="app">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e5" value="código" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=13;" edge="1" parent="1" source="git" target="entry">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e6" value="administración" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=13;" edge="1" parent="1" source="ops" target="db">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e7" value="OIDC" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=13;" edge="1" parent="1" source="app" target="google">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e8" value="REST" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=13;" edge="1" parent="1" source="app" target="brevo">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e9" value="REST" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=13;" edge="1" parent="1" source="app" target="weather">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e10" value="HTTPS" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=13;" edge="1" parent="1" source="browser" target="osm">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e11" value="acción manual" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=13;dashed=1;exitX=1;exitY=0.8;entryX=1;entryY=0.5;" edge="1" parent="1" source="browser" target="wa">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ad02" name="AD-02 Beta externa">
+    <mxGraphModel dx="1400" dy="1000" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1600" pageHeight="1100">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b&gt;CONVOCADOS | Beta externa en notebook&lt;/b&gt;&lt;br&gt;AD-02 · v0.2 · Diseño aprobado, no desplegado" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#ffffff;fontColor=#172b4d;fontSize=15;spacing=8;fontSize=24;align=left;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="20" width="1500" height="65" />
+        </mxCell>
+        <mxCell id="boundary" value="&lt;b&gt;NOTEBOOK WINDOWS · servidor inicial&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1f5f9;strokeColor=#64748b;fontColor=#172b4d;fontSize=15;spacing=8;verticalAlign=top;align=left;dashed=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="220" width="1000" height="630" />
+        </mxCell>
+        <mxCell id="browser" value="&lt;b&gt;Navegador web&lt;/b&gt;&lt;br&gt;HTML / CSS / JS · Leaflet" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="105" width="380" height="75" />
+        </mxCell>
+        <mxCell id="entry" value="&lt;b&gt;Agente ngrok&lt;/b&gt;&lt;br&gt;Túnel saliente · HTTP local" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="280" width="380" height="85" />
+        </mxCell>
+        <mxCell id="app" value="&lt;b&gt;Go · monolito modular&lt;/b&gt;&lt;br&gt;127.0.0.1:8080 (propuesto)&lt;br&gt;API REST · servicios · jobs" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="440" width="380" height="110" />
+        </mxCell>
+        <mxCell id="db" value="&lt;b&gt;MySQL 8.4 LTS · InnoDB&lt;/b&gt;&lt;br&gt;127.0.0.1:3306 · privado" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="650" width="380" height="90" />
+        </mxCell>
+        <mxCell id="config" value="&lt;b&gt;Configuración y secretos&lt;/b&gt;&lt;br&gt;Variables de entorno / almacén por definir&lt;br&gt;Claves API · BD · cifrado TOTP" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="65" y="440" width="245" height="110" />
+        </mxCell>
+        <mxCell id="ops" value="&lt;b&gt;Operación propuesta&lt;/b&gt;&lt;br&gt;Sin suspensión · recuperación&lt;br&gt;Backups externos · logs seguros" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="65" y="650" width="245" height="110" />
+        </mxCell>
+        <mxCell id="git" value="&lt;b&gt;GitHub&lt;/b&gt;&lt;br&gt;Repositorio · entrega manual o CI por definir" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e2e8f0;strokeColor=#64748b;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="65" y="280" width="245" height="85" />
+        </mxCell>
+        <mxCell id="google" value="&lt;b&gt;Google OIDC&lt;/b&gt;&lt;br&gt;Identidad · HTTPS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e2e8f0;strokeColor=#64748b;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1130" y="280" width="390" height="85" />
+        </mxCell>
+        <mxCell id="brevo" value="&lt;b&gt;Brevo REST&lt;/b&gt;&lt;br&gt;Correo transaccional · HTTPS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e2e8f0;strokeColor=#64748b;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1130" y="410" width="390" height="85" />
+        </mxCell>
+        <mxCell id="weather" value="&lt;b&gt;Open-Meteo&lt;/b&gt;&lt;br&gt;Pronóstico · HTTPS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e2e8f0;strokeColor=#64748b;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1130" y="540" width="390" height="85" />
+        </mxCell>
+        <mxCell id="osm" value="&lt;b&gt;OpenStreetMap&lt;/b&gt;&lt;br&gt;Teselas desde navegador · atribución" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e2e8f0;strokeColor=#64748b;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1130" y="105" width="390" height="75" />
+        </mxCell>
+        <mxCell id="wa" value="&lt;b&gt;WhatsApp&lt;/b&gt;&lt;br&gt;Enlaces y recordatorios manuales&lt;br&gt;Sin API de envío automático" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e2e8f0;strokeColor=#64748b;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1130" y="700" width="390" height="100" />
+        </mxCell>
+        <mxCell id="note" value="&lt;b&gt;Pendientes:&lt;/b&gt; capacidad, conexión, cuotas, URL real, OAuth, backups externos y recuperación. Nube y dominio propio aplazados. No aptitud productiva comprobada. Validación relacional diferida." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#94a3b8;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="900" width="1480" height="100" />
+        </mxCell>
+        <mxCell id="e1" value="HTTPS" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=13;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="browser" target="tunnel">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2" value="HTTP interno" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=13;" edge="1" parent="1" source="entry" target="app">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e3" value="SQL / database/sql" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=13;" edge="1" parent="1" source="app" target="db">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e4" value="configuración" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=13;" edge="1" parent="1" source="config" target="app">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e5" value="código" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=13;" edge="1" parent="1" source="git" target="entry">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e6" value="administración" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=13;" edge="1" parent="1" source="ops" target="db">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e7" value="OIDC" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=13;" edge="1" parent="1" source="app" target="google">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e8" value="REST" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=13;" edge="1" parent="1" source="app" target="brevo">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e9" value="REST" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=13;" edge="1" parent="1" source="app" target="weather">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e10" value="HTTPS" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=13;" edge="1" parent="1" source="browser" target="osm">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e11" value="acción manual" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=13;dashed=1;exitX=1;exitY=0.8;entryX=1;entryY=0.5;" edge="1" parent="1" source="browser" target="wa">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      <mxCell id="tunnel" value="&lt;b&gt;ngrok cloud · HTTPS&lt;/b&gt;&lt;br&gt;Subdominio gratuito asignado" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;" vertex="1" parent="1"><mxGeometry x="760" y="105" width="280" height="85" as="geometry" /></mxCell><mxCell id="e12" value="Túnel seguro" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="tunnel" target="entry"><mxGeometry relative="1" as="geometry" /></mxCell></root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
