@@ -5,7 +5,7 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="title" value="&lt;b&gt;CONVOCADOS | Desarrollo local&lt;/b&gt;&lt;br&gt;AD-01 · v0.2 · Diseño para revisión" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#ffffff;fontColor=#172b4d;fontSize=15;spacing=8;fontSize=24;align=left;" vertex="1" parent="1">
+        <mxCell id="title" value="&lt;b&gt;CONVOCADOS | Desarrollo local&lt;/b&gt;&lt;br&gt;AD-01 · v1.0 · Línea base aprobada" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#ffffff;fontColor=#172b4d;fontSize=15;spacing=8;fontSize=24;align=left;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="40" y="20" width="1500" height="65" />
         </mxCell>
         <mxCell id="boundary" value="&lt;b&gt;EQUIPO LOCAL · Windows&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1f5f9;strokeColor=#64748b;fontColor=#172b4d;fontSize=15;spacing=8;verticalAlign=top;align=left;dashed=1;" vertex="1" parent="1">
@@ -17,7 +17,7 @@
         <mxCell id="entry" value="&lt;b&gt;VS Code · Git · Go CLI&lt;/b&gt;&lt;br&gt;Ejecución y depuración local" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="350" y="280" width="380" height="85" />
         </mxCell>
-        <mxCell id="app" value="&lt;b&gt;Aplicación Go · monolito modular&lt;/b&gt;&lt;br&gt;HTTP / API REST · servicios · repositorios&lt;br&gt;Jobs internos (propuesta)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
+        <mxCell id="app" value="&lt;b&gt;Aplicación Go · monolito modular&lt;/b&gt;&lt;br&gt;HTTP / API REST · servicios · repositorios&lt;br&gt;Jobs internos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="350" y="440" width="380" height="110" />
         </mxCell>
         <mxCell id="db" value="&lt;b&gt;MySQL 8.4 LTS · InnoDB&lt;/b&gt;&lt;br&gt;Instancia local · base de desarrollo" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
@@ -91,7 +91,7 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="title" value="&lt;b&gt;CONVOCADOS | Beta externa en notebook&lt;/b&gt;&lt;br&gt;AD-02 · v0.2 · Diseño aprobado, no desplegado" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#ffffff;fontColor=#172b4d;fontSize=15;spacing=8;fontSize=24;align=left;" vertex="1" parent="1">
+        <mxCell id="title" value="&lt;b&gt;CONVOCADOS | Beta externa en notebook&lt;/b&gt;&lt;br&gt;AD-02 · v1.0 · Diseño aprobado, no desplegado" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#ffffff;fontColor=#172b4d;fontSize=15;spacing=8;fontSize=24;align=left;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="40" y="20" width="1500" height="65" />
         </mxCell>
         <mxCell id="boundary" value="&lt;b&gt;NOTEBOOK WINDOWS · servidor inicial&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1f5f9;strokeColor=#64748b;fontColor=#172b4d;fontSize=15;spacing=8;verticalAlign=top;align=left;dashed=1;" vertex="1" parent="1">
@@ -112,7 +112,7 @@
         <mxCell id="config" value="&lt;b&gt;Configuración y secretos&lt;/b&gt;&lt;br&gt;Variables de entorno / almacén por definir&lt;br&gt;Claves API · BD · cifrado TOTP" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="65" y="440" width="245" height="110" />
         </mxCell>
-        <mxCell id="ops" value="&lt;b&gt;Operación propuesta&lt;/b&gt;&lt;br&gt;Sin suspensión · recuperación&lt;br&gt;Backups externos · logs seguros" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
+        <mxCell id="ops" value="&lt;b&gt;Operación prevista&lt;/b&gt;&lt;br&gt;Sin suspensión · recuperación&lt;br&gt;Backups externos · logs seguros" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="65" y="650" width="245" height="110" />
         </mxCell>
         <mxCell id="git" value="&lt;b&gt;GitHub&lt;/b&gt;&lt;br&gt;Repositorio · entrega manual o CI por definir" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e2e8f0;strokeColor=#64748b;fontColor=#172b4d;fontSize=15;spacing=8;" vertex="1" parent="1">
