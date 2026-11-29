@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="DE-10" name="DE-10 Ciclo de vida de una calificación">
+    <mxGraphModel page="1" pageWidth="1500" pageHeight="2200" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="DE-10 — Ciclo de vida de una calificación" style="text;html=1;fontSize=23;fontStyle=1;align=left;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="15" width="1400" height="45" />
+        </mxCell>
+        <mxCell id="trace" value="CU-RE-07/08/09/05 | HU-RE-03 | RF-RE-03/04 | CA-26" style="text;html=1;whiteSpace=wrap;align=left;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="65" width="1400" height="65" />
+        </mxCell>
+        <mxCell id="i" value="" style="ellipse;fillColor=#222222;strokeColor=#222222;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="485" y="150" width="30" height="30" />
+        </mxCell>
+        <mxCell id="a" value="Válida provisional" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="260" width="300" height="90" />
+        </mxCell>
+        <mxCell id="b" value="Invalidada provisional" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="20" y="500" width="300" height="90" />
+        </mxCell>
+        <mxCell id="c" value="Consolidada válida" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="850" width="300" height="90" />
+        </mxCell>
+        <mxCell id="d" value="Consolidada excluida" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="20" y="850" width="300" height="90" />
+        </mxCell>
+        <mxCell id="z" value="" style="ellipse;shape=doubleEllipse;fillColor=#222222;strokeColor=#222222;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="485" y="1050" width="30" height="30" />
+        </mxCell>
+        <mxCell id="e0" value="Registro elegible" edge="1" parent="1" source="i" target="a" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e1" value="Editar dentro del plazo; no retirar" edge="1" parent="1" source="a" target="a" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2" value="Ausencia de cualquiera de los extremos" edge="1" parent="1" source="a" target="b" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e3" value="Corrección: ambos presentes y plazo abierto" edge="1" parent="1" source="b" target="a" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e4" value="Cierre exitoso: ambos elegibles" edge="1" parent="1" source="a" target="c" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e5" value="Cierre exitoso: no elegible" edge="1" parent="1" source="a" target="d" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e6" value="Cierre exitoso: sigue inválida" edge="1" parent="1" source="b" target="d" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e7" value="Cierre exitoso: elegibilidad final válida" edge="1" parent="1" source="b" target="c" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e8" value="" edge="1" parent="1" source="c" target="z" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e9" value="" edge="1" parent="1" source="d" target="z" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="note" value="Estados conceptuales, no necesariamente enum MySQL. Votos inválidos se conservan para rehabilitación durante el plazo. DR-03: no retiro voluntario. DR-04: solo consolidados válidos computan, desde el primer voto. DR-05: al vencer plazo bloquear edición y correcciones aun si falla cierre; conservar publicación anterior y reintentar. Retención según privacidad; partido cancelado excluido." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;align=left;spacing=12;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="900" y="150" width="530" height="220" />
+        </mxCell>
+      <mxCell id="retryA" value="Falla cierre: bloqueada para edición; reintentar" edge="1" parent="1" source="a" target="a" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="retryB" value="Falla cierre: bloqueada para edición; reintentar" edge="1" parent="1" source="b" target="b" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

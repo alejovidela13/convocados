@@ -1,0 +1,244 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="DA-11" name="DA-11 Registro y consolidación de asistencia">
+    <mxGraphModel page="1" pageWidth="1500" pageHeight="2200" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="DA-11 — Registro y consolidación de asistencia" style="text;html=1;fontSize=23;fontStyle=1;align=left;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="15" width="1400" height="45" />
+        </mxCell>
+        <mxCell id="trace" value="CU-RE-01 a 05, 08 | HU-RE-01 | RF-RE-01/02/04 | CA-07/26" style="text;html=1;whiteSpace=wrap;align=left;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="65" width="1400" height="65" />
+        </mxCell>
+        <mxCell id="i" value="" style="ellipse;fillColor=#222222;strokeColor=#222222;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="485" y="150" width="30" height="30" />
+        </mxCell>
+        <mxCell id="a" value="Sistema: recuperar historial de participación del partido realizado y finalizado" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="210" width="300" height="90" />
+        </mxCell>
+        <mxCell id="b" value="¿Ventana abierta y organizador autorizado?" style="rhombus;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="340" width="300" height="90" />
+        </mxCell>
+        <mxCell id="c" value="Organizador: consultar y registrar ausencia o corregir ausencia propia o ajena" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="480" width="300" height="90" />
+        </mxCell>
+        <mxCell id="d" value="Sistema: validar elegibilidad y plazo dentro de transacción" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="610" width="300" height="90" />
+        </mxCell>
+        <mxCell id="e" value="¿Operación válida?" style="rhombus;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="740" width="300" height="90" />
+        </mxCell>
+        <mxCell id="g" value="Guardar ausencia o restaurar presencia; reevaluar votos de ambos extremos" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="880" width="300" height="90" />
+        </mxCell>
+        <mxCell id="h" value="Confirmar transacción; sin publicar resultados provisionales" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="1010" width="300" height="90" />
+        </mxCell>
+        <mxCell id="j" value="Sistema: al fin + 24 h bloquear modificaciones" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="1140" width="300" height="90" />
+        </mxCell>
+        <mxCell id="k" value="Consolidar un evento como máximo por jugador: situación definitiva y última baja si corresponde; reevaluar votos" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="1270" width="300" height="90" />
+        </mxCell>
+        <mxCell id="l" value="Calcular promedios y cantidades; publicar consistentemente" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="1400" width="300" height="90" />
+        </mxCell>
+        <mxCell id="z" value="" style="ellipse;shape=doubleEllipse;fillColor=#222222;strokeColor=#222222;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="485" y="1540" width="30" height="30" />
+        </mxCell>
+        <mxCell id="x" value="Denegar modificación; consulta autorizada solo lectura" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="20" y="480" width="300" height="90" />
+        </mxCell>
+        <mxCell id="y" value="Revertir operación e informar" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="20" y="880" width="300" height="90" />
+        </mxCell>
+        <mxCell id="q" value="Error: revertir, conservar promedios públicos anteriores y reintentar sin reabrir plazo" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="20" y="1400" width="300" height="90" />
+        </mxCell>
+        <mxCell id="e0" value="" edge="1" parent="1" source="i" target="a" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e1" value="" edge="1" parent="1" source="a" target="b" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2" value="Sí" edge="1" parent="1" source="b" target="c" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e3" value="No" edge="1" parent="1" source="b" target="x" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e4" value="" edge="1" parent="1" source="c" target="d" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e5" value="" edge="1" parent="1" source="d" target="e" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e6" value="Sí" edge="1" parent="1" source="e" target="g" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e7" value="No / error" edge="1" parent="1" source="e" target="y" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e8" value="" edge="1" parent="1" source="g" target="h" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e9" value="Otra corrección" edge="1" parent="1" source="h" target="c" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e10" value="Vence plazo" edge="1" parent="1" source="h" target="j" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e11" value="Proceso automático independiente" edge="1" parent="1" source="x" target="j" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e12" value="Reintento vigente" edge="1" parent="1" source="y" target="c" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e13" value="" edge="1" parent="1" source="j" target="k" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e14" value="" edge="1" parent="1" source="k" target="l" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e15" value="Éxito" edge="1" parent="1" source="l" target="z" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e16" value="Error" edge="1" parent="1" source="l" target="q" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e17" value="Reintento" edge="1" parent="1" source="q" target="j" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="note" value="Ventana: [fin, fin + 24 h). DR-01/02: reincorporado presente = 5; confirmado ausente = 1; si termina de baja, última baja tardía (&lt; 1 h) = 3, anticipada excluida. Excluir expulsión, falta de reconfirmación y partido cancelado. Un evento máximo por jugador y partido. DR-05: cierre idempotente, sin extender plazo; conservar publicación anterior ante error." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;align=left;spacing=12;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="900" y="150" width="530" height="220" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="DA-12" name="DA-12 Calificación y consolidación de reputación">
+    <mxGraphModel page="1" pageWidth="1500" pageHeight="2200" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="DA-12 — Calificación y consolidación de reputación" style="text;html=1;fontSize=23;fontStyle=1;align=left;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="15" width="1400" height="45" />
+        </mxCell>
+        <mxCell id="trace" value="CU-RE-06 a 10, 05 | HU-RE-03/05 | RF-RE-03/04 | CA-26" style="text;html=1;whiteSpace=wrap;align=left;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="65" width="1400" height="65" />
+        </mxCell>
+        <mxCell id="i" value="" style="ellipse;fillColor=#222222;strokeColor=#222222;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="485" y="150" width="30" height="30" />
+        </mxCell>
+        <mxCell id="a" value="Jugador: acceder por sesión o token personal" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="210" width="300" height="90" />
+        </mxCell>
+        <mxCell id="b" value="¿Partido realizado, finalizado, plazo abierto e identidad válida?" style="rhombus;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="340" width="300" height="90" />
+        </mxCell>
+        <mxCell id="c" value="Sistema: listar presentes elegibles, excluir al evaluador" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="480" width="300" height="90" />
+        </mxCell>
+        <mxCell id="d" value="Jugador: elegir destinatario y cuatro enteros de 1 a 5" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="610" width="300" height="90" />
+        </mxCell>
+        <mxCell id="e" value="Sistema: validar ambos presentes, plazo, identidad y unicidad dentro de transacción" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="740" width="300" height="90" />
+        </mxCell>
+        <mxCell id="g" value="¿Voto elegible?" style="rhombus;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="870" width="300" height="90" />
+        </mxCell>
+        <mxCell id="h" value="Insertar o editar voto propio único por partido y par dirigido; no permitir retiro voluntario" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="1010" width="300" height="90" />
+        </mxCell>
+        <mxCell id="j" value="Confirmar guardado provisional" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="1140" width="300" height="90" />
+        </mxCell>
+        <mxCell id="k" value="Sistema: reevaluar votos ante cambio de asistencia" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="1270" width="300" height="90" />
+        </mxCell>
+        <mxCell id="l" value="Al vencer 24 h bloquear cambios; consolidar votos elegibles y calcular cuatro promedios y cantidades" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="1400" width="300" height="90" />
+        </mxCell>
+        <mxCell id="m" value="Publicar desde el primer voto consolidado válido, con cantidad; respetar visibilidad y anonimato" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="1530" width="300" height="90" />
+        </mxCell>
+        <mxCell id="z" value="" style="ellipse;shape=doubleEllipse;fillColor=#222222;strokeColor=#222222;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="485" y="1670" width="30" height="30" />
+        </mxCell>
+        <mxCell id="x" value="Denegar acceso a evaluación" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="20" y="480" width="300" height="90" />
+        </mxCell>
+        <mxCell id="y" value="Rechazar y revertir si corresponde" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="20" y="1010" width="300" height="90" />
+        </mxCell>
+        <mxCell id="e0" value="" edge="1" parent="1" source="i" target="a" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e1" value="" edge="1" parent="1" source="a" target="b" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2" value="Sí" edge="1" parent="1" source="b" target="c" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e3" value="No" edge="1" parent="1" source="b" target="x" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e4" value="" edge="1" parent="1" source="c" target="d" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e5" value="" edge="1" parent="1" source="d" target="e" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e6" value="" edge="1" parent="1" source="e" target="g" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e7" value="Sí" edge="1" parent="1" source="g" target="h" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e8" value="No" edge="1" parent="1" source="g" target="y" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e9" value="" edge="1" parent="1" source="h" target="j" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e10" value="Otra evaluación / edición" edge="1" parent="1" source="j" target="c" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e11" value="Cambio de asistencia" edge="1" parent="1" source="j" target="k" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e12" value="Vence plazo" edge="1" parent="1" source="j" target="l" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e13" value="Vence plazo" edge="1" parent="1" source="k" target="l" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e14" value="" edge="1" parent="1" source="l" target="m" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e15" value="Éxito" edge="1" parent="1" source="m" target="z" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e16" value="" edge="1" parent="1" source="x" target="z" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e17" value="" edge="1" parent="1" source="y" target="z" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="note" value="DR-03: voto voluntario, editable solo dentro del plazo y con elegibilidad; no se permite retirarlo. Sin comentarios ni autoevaluación. DR-04: sin votos, Sin valoración; desde un voto consolidado válido, publicar promedio por criterio y cantidad. DR-05: cierre aun sin votos; revertir ante error, mantener publicación anterior y reintentar sin ampliar plazo." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;align=left;spacing=12;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="900" y="150" width="530" height="220" />
+        </mxCell>
+      <mxCell id="retry" value="Error: revertir cierre, mantener promedios públicos anteriores y reintentar" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="20" y="1530" width="300" height="90" />
+        </mxCell>
+        <mxCell id="retry1" value="Error de consolidación/publicación" edge="1" parent="1" source="m" target="retry" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="retry2" value="Reintento sin ampliar plazo" edge="1" parent="1" source="retry" target="l" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=12;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
