@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="DA-18 Asignación, activación y revocación" id="DA-18">
+    <mxGraphModel page="1" pageWidth="1500" pageHeight="2400" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="a" value="Inicio · Gestor" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="400" y="20" width="250" height="78" />
+        </mxCell>
+        <mxCell id="b" value="Sistema: validar sesión, TOTP y reautenticación ≤ 5 min" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="400" y="130" width="250" height="78" />
+        </mxCell>
+        <mxCell id="c" value="¿Autorizado?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="415" y="240" width="220" height="100" />
+        </mxCell>
+        <mxCell id="x" value="Denegar sin cambios" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="250" width="250" height="78" />
+        </mxCell>
+        <mxCell id="d" value="Gestor: seleccionar operación" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="400" y="370" width="250" height="78" />
+        </mxCell>
+        <mxCell id="e" value="¿Revocar?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="415" y="480" width="220" height="100" />
+        </mxCell>
+        <mxCell id="f" value="Gestor: verificar autorización externa y establecimiento adherido activo" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="400" y="610" width="250" height="78" />
+        </mxCell>
+        <mxCell id="g" value="¿Verificación favorable?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="415" y="720" width="220" height="100" />
+        </mxCell>
+        <mxCell id="h" value="¿Cuenta existente?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="415" y="850" width="220" height="100" />
+        </mxCell>
+        <mxCell id="i" value="Preparar cuenta nueva y temporal aleatoria 24 h; hash; entrega privada única tras commit" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="80" y="990" width="250" height="100" />
+        </mxCell>
+        <mxCell id="j" value="Conservar credenciales; preparar invitación 7 días; nueva emisión expresa tras rechazo/vencimiento" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="710" y="990" width="250" height="100" />
+        </mxCell>
+        <mxCell id="k" value="Transacción: revalidar unicidad, crear cuenta si procede, revocar anterior si reasigna, crear pendiente y auditar; rollback si falla" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="400" y="1120" width="250" height="100" />
+        </mxCell>
+        <mxCell id="l" value="Titular: verificar correo; nueva cuenta cambia temporal; existente acepta invitación" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="400" y="1250" width="250" height="78" />
+        </mxCell>
+        <mxCell id="m" value="¿Requisitos vigentes y completos?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="415" y="1370" width="220" height="100" />
+        </mxCell>
+        <mxCell id="p" value="Temporal vencida: pendiente sin acceso, regenerar. Invitación vencida/rechazada: cerrar y conservar historial; nueva emisión expresa" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="710" y="1380" width="250" height="100" />
+        </mxCell>
+        <mxCell id="q" value="Transacción: activar permiso y auditar; habilitar solicitudes si primer activo y condiciones válidas" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="400" y="1500" width="250" height="100" />
+        </mxCell>
+        <mxCell id="r" value="Advertir si último administrador; ¿gestor confirma revocación? Motivo opcional" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="710" y="610" width="250" height="78" />
+        </mxCell>
+        <mxCell id="s" value="Transacción: revocar permiso y acceso administrativo; conservar sesiones personales válidas; suspender nuevas solicitudes si último activo; auditar" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="710" y="740" width="250" height="100" />
+        </mxCell>
+        <mxCell id="t" value="Solo tras commit exitoso: notificar por correo y aviso interno. Ante fallo de auditoría: rollback completo y permitir reintento" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="400" y="1640" width="250" height="100" />
+        </mxCell>
+        <mxCell id="z" value="Fin" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="400" y="1770" width="250" height="78" />
+        </mxCell>
+        <mxCell id="e0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="a" target="b">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="b" target="c">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="c" target="x">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e3" value="Sí" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="c" target="d">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="d" target="e">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e5" value="Sí" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="e" target="r">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e6" value="Confirma" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="r" target="s">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e7" value="Commit exitoso (si hubo cambios)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="s" target="t">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e8" value="No: alta/reasignación" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="e" target="f">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="f" target="g">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e10" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="g" target="x">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e11" value="Sí" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="g" target="h">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e12" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="h" target="i">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e13" value="Sí" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="h" target="j">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="i" target="k">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="j" target="k">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e16" value="Commit exitoso; entregar/notificar asignación" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="k" target="l">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="l" target="m">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e18" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="m" target="p">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e19" value="Sí" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="m" target="q">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e20" value="Commit exitoso (si hubo cambios)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="q" target="t">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e21" value="Commit exitoso (si hubo cambios)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="p" target="t">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="t" target="z">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="x" target="z">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="note" value="Trazabilidad: CU-PE-01 a 14; HU-PE-01 a 04; RF-PE-01/02/03/04; RF-RS-13; CA-11/30/31/32/33. Auditar cada cambio sensible, no solo al final. Revalidar permisos en cada escritura; revertir ante error. Reasignación revoca acceso anterior inmediatamente; conservar reservas y pendientes. Sesión máxima 7 días, bloqueo por inactividad 30 min. TOTP gestor obligatorio, administrador opcional. Recuperación no elude TOTP. Gestor no hereda agenda. Regenerar temporal solo cuenta nueva sin activar; invalida anterior. No registrar secretos. DPE-01/03: cerrar invitación vencida/rechazada; nueva emisión expresa, sin reactivar historial. DPE-02: temporal vencida mantiene pendiente; regenerar con auditoría. DPE-04: conservar sesiones personales válidas; validar permiso en cada operación. DPE-05: auditoría en la misma transacción de cada cambio sensible, incluidas regeneración y aceptación; rollback si falla, notificar solo tras commit. DPE-06: impedir desactivación/eliminación del único gestor sin continuidad segura (guardia compartida con ECU-01)." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;align=left;spacing=12;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1020" y="40" width="430" height="820" />
+        </mxCell>
+      <mxCell id="desiste" value="No / desistir sin cambios" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="r" target="z">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="fail" value="Revertir operación sensible completa; permitir reintento autorizado" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="70" y="1640" width="250" height="100" />
+        </mxCell>
+        <mxCell id="fail_k" value="Falla de auditoría / transacción" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="k" target="fail">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="fail_p" value="Falla de auditoría / transacción" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="p" target="fail">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="fail_q" value="Falla de auditoría / transacción" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="q" target="fail">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="fail_s" value="Falla de auditoría / transacción" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="s" target="fail">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="fail_end" value="Sin cambios de esa operación" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="fail" target="z">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="DE-09 Asignación administrativa" id="DE-09">
+    <mxGraphModel page="1" pageWidth="1500" pageHeight="2400" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="a" value="Inicio" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="400" y="30" width="250" height="78" />
+        </mxCell>
+        <mxCell id="p" value="Pendiente" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="400" y="180" width="250" height="78" />
+        </mxCell>
+        <mxCell id="v" value="Activa" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="400" y="420" width="250" height="78" />
+        </mxCell>
+        <mxCell id="r" value="Revocada" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="400" y="690" width="250" height="78" />
+        </mxCell>
+        <mxCell id="j" value="Rechazada (resultado conceptual)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="70" y="420" width="250" height="78" />
+        </mxCell>
+        <mxCell id="e" value="Invitación vencida (resultado conceptual)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="730" y="420" width="250" height="78" />
+        </mxCell>
+        <mxCell id="z" value="Fin de asignación" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="400" y="870" width="250" height="78" />
+        </mxCell>
+        <mxCell id="e0" value="Crear asignación" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="a" target="p">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e1" value="Requisitos completos y aceptación cuando corresponda; commit con auditoría" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="p" target="v">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2" value="Titular rechaza; cerrar y conservar historial" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="p" target="j">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e3" value="Invitación existente vence a los 7 días; cerrar y conservar historial" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="p" target="e">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e4" value="Temporal vencida: sigue pendiente sin acceso; regenerar y auditar" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="p" target="p">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e5" value="Revocar con auditoría" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="p" target="r">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e6" value="Revocar o reasignar; invalidar acceso admin, conservar sesiones personales válidas" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="v" target="r">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="r" target="z">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="j" target="z">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;" edge="1" parent="1" source="e" target="z">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="note" value="Trazabilidad: CU-PE-04/05/06/07/08/09/12/14; HU-PE-02/03; RF-PE-01/02; CA-30/31. Rechazo y vencimiento son resultados conceptuales, no estados persistidos decididos. Temporal vencida no activa permiso; regeneración invalida anterior. Invitación vencida o rechazada: cerrar y conservar historial; gestor puede emitir nueva asignación/invitación, sin reactivar la anterior. Reasignar crea otra asignación pendiente. Revocación no elimina cuenta ni reservas. Sin activos suspender nuevas solicitudes; conservar pendientes hasta resolución o vencimiento. DPE-05: toda transición sensible requiere auditoría en la misma transacción; si falla, permanece el estado anterior y se permite reintentar. DPE-06: impedir baja del único gestor sin continuidad segura; regla de cuenta, no estado de asignación." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;align=left;spacing=12;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1020" y="40" width="430" height="680" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
