@@ -1,0 +1,401 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram name="DA-14 Solicitud y confirmación" id="DA-14">
+    <mxGraphModel grid="1" page="1" pageWidth="1600" pageHeight="2400">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="DA-14 Solicitud y confirmación" style="text;html=1;fontSize=22;fontStyle=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="1200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="refs" value="CU-RS-01 a 10, 21, 22, 25 | HU-RS-01/02/03/04/09 | RF-RS-01 a 06, 10, 11, 13" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#aaaaaa;align=left;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="65" width="1200" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="v0" value="Inicio" style="ellipse;fillColor=#666666;fontColor=#ffffff;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="150" width="90" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="v1" value="Usuario: elegir cancha e intervalo futuro" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="230" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v2" value="Sistema: validar sesión, adhesión, admin activo, horizonte, grilla y disponibilidad" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="350" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v3" value="¿Válido?" style="rhombus;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="470" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v4" value="Informar y elegir alternativa" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="800" y="470" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v5" value="Mostrar tarifa y total; usuario confirma cotización" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="590" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v6" value="Guardar pendiente y vínculo opcional; notificar administrador" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="710" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v7" value="Administrador: revisar pendiente futura y permiso" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="830" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v8" value="¿Confirmar?" style="rhombus;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="950" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v9" value="Rechazar; motivo opcional; notificar y permitir alternativa" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="800" y="950" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v10" value="Sistema: transacción y revalidación DA-15; conservar precio" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="1070" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v11" value="¿Sin conflicto y antes del inicio?" style="rhombus;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="1190" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v12" value="No confirmar; si venció marcar vencida; si bloqueo conservar pendiente" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="800" y="1190" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v13" value="Confirmar; rechazar pendientes incompatibles físicamente o superpuestas del mismo titular registrado; actualizar partidos; commit" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="1310" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v14" value="Notificar después del commit" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="1430" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v15" value="Fin" style="ellipse;fillColor=#666666;fontColor=#ffffff;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="1550" width="90" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="v16" value="Alternativas: reserva manual con nombre/teléfono, sin horizonte web; vínculo de confirmada propia futura sin otro partido. Cancelación antes de inicio: titular sin aprobación; admin exige motivo en confirmada. Cancela partido vinculado y libera sin penalización.&#10;DRS-01: incluye otros establecimientos; no identificar clientes manuales por teléfono. DRS-04: desde el inicio no cancelar ni liberar intervalo." style="shape=note;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="700" width="330" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="edge0" value="" edge="1" parent="1" source="v0" target="v1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" value="" edge="1" parent="1" source="v1" target="v2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" value="" edge="1" parent="1" source="v2" target="v3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3" value="No" edge="1" parent="1" source="v3" target="v4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" value="" edge="1" parent="1" source="v4" target="v1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge5" value="Sí" edge="1" parent="1" source="v3" target="v5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge6" value="" edge="1" parent="1" source="v5" target="v6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge7" value="" edge="1" parent="1" source="v6" target="v7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge8" value="" edge="1" parent="1" source="v7" target="v8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge9" value="Rechazar" edge="1" parent="1" source="v8" target="v9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge10" value="" edge="1" parent="1" source="v9" target="v15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge11" value="Confirmar" edge="1" parent="1" source="v8" target="v10" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge12" value="" edge="1" parent="1" source="v10" target="v11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge13" value="No" edge="1" parent="1" source="v11" target="v12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge14" value="" edge="1" parent="1" source="v12" target="v15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge15" value="Sí" edge="1" parent="1" source="v11" target="v13" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge16" value="" edge="1" parent="1" source="v13" target="v14" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge17" value="" edge="1" parent="1" source="v14" target="v15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="DA-15 Conflictos y bloqueos" id="DA-15">
+    <mxGraphModel grid="1" page="1" pageWidth="1600" pageHeight="2400">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="DA-15 Conflictos y bloqueos" style="text;html=1;fontSize=22;fontStyle=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="1200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="refs" value="CU-RS-23/24/25 | HU-RS-10 | RF-RS-02/08/10/12 | CA-18/28/29" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#aaaaaa;align=left;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="65" width="1200" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="v0" value="Inicio" style="ellipse;fillColor=#666666;fontColor=#ffffff;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="150" width="90" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="v1" value="Sistema: iniciar transacción; bloquear establecimiento y titular registrado si corresponde" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="230" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v2" value="Validar intervalo, permisos y estado actual" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="350" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v3" value="Consultar confirmadas y bloqueos en misma cancha o incompatibles directas" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="470" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v4" value="¿Solapamiento? inicio existente &lt; fin nuevo Y fin existente &gt; inicio nuevo" style="rhombus;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="590" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v5" value="Denegar operación; no cancelar confirmadas; revertir" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="800" y="590" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v6" value="¿Titular registrado con confirmada superpuesta?" style="rhombus;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="710" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v7" value="Denegar confirmación y revertir" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="800" y="710" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v8" value="¿Crear bloqueo?" style="rhombus;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="830" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v9" value="Registrar bloqueo; conservar pendientes afectadas" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="800" y="830" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v10" value="Confirmar reserva/manual/serie; rechazar pendientes físicas incompatibles y, si hay titular registrado, sus pendientes superpuestas en cualquier establecimiento" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="950" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v11" value="Commit; liberar locks; notificar después" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="1070" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v12" value="Fin" style="ellipse;fillColor=#666666;fontColor=#ffffff;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="1190" width="90" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="v13" value="Completa incompatible con A y B; A y B independientes. Intervalos contiguos permitidos. Deadlock: rollback y reintento controlado. Liberar bloqueo futuro no reactiva rechazadas.&#10;DRS-01: rechazo y confirmación atómicos; conservar historial, notificar afectados y no reactivar rechazadas." style="shape=note;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="350" width="330" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="edge0" value="" edge="1" parent="1" source="v0" target="v1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" value="" edge="1" parent="1" source="v1" target="v2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" value="" edge="1" parent="1" source="v2" target="v3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3" value="" edge="1" parent="1" source="v3" target="v4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" value="Sí" edge="1" parent="1" source="v4" target="v5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge5" value="" edge="1" parent="1" source="v5" target="v12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge6" value="No" edge="1" parent="1" source="v4" target="v6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge7" value="Sí" edge="1" parent="1" source="v6" target="v7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge8" value="" edge="1" parent="1" source="v7" target="v12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge9" value="No / no aplica" edge="1" parent="1" source="v6" target="v8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge10" value="Sí" edge="1" parent="1" source="v8" target="v9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge11" value="" edge="1" parent="1" source="v9" target="v11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge12" value="No" edge="1" parent="1" source="v8" target="v10" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge13" value="" edge="1" parent="1" source="v10" target="v11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge14" value="" edge="1" parent="1" source="v11" target="v12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="DA-16 Turnos fijos semanales" id="DA-16">
+    <mxGraphModel grid="1" page="1" pageWidth="1600" pageHeight="2400">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="DA-16 Turnos fijos semanales" style="text;html=1;fontSize=22;fontStyle=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="1200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="refs" value="CU-RS-11 a 16 | HU-RS-05/06 | RF-RS-05/07/08/10/11 | CA-10/20/28" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#aaaaaa;align=left;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="65" width="1200" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="v0" value="Inicio" style="ellipse;fillColor=#666666;fontColor=#ffffff;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="150" width="90" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="v1" value="Admin: cancha, día, horario, inicio/fin vigencia, dos teléfonos distintos" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="230" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v2" value="Sistema: generar todas las fechas semanales; cotizar" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="350" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v3" value="Admin: revisar y confirmar" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="470" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v4" value="Transacción: validar todas las ocurrencias DA-15" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="590" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v5" value="¿Todas compatibles?" style="rhombus;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="710" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v6" value="Revertir toda la serie; informar fechas conflictivas" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="800" y="710" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v7" value="Crear serie y confirmadas; rechazar pendientes incompatibles; commit" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="830" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v8" value="Gestionar serie: cancelar fecha/futuras antes del inicio; actualizar precio o contactos futuros; evaluar finalización anticipada" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="950" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v9" value="Sin ocurrencias futuras activas: finalizar anticipadamente si fueron canceladas; si sigue activa, aviso 7 días antes y renovación manual" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="1070" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v10" value="Fin" style="ellipse;fillColor=#666666;fontColor=#ffffff;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="1190" width="90" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="v11" value="Cancelar exige motivo; cancelar partidos vinculados y avisos pendientes. No alterar iniciadas/pasadas. Precio general no cambia ocurrencias; actualización expresa notifica. Sin máximo funcional de vigencia.&#10;DRS-02: cambio de precio genera aviso independiente, sin reiniciar envíos. DRS-06: dos teléfonos distintos; conservar historial y actualizar contactos futuros. DRS-05: no alterar ocurrencias iniciadas ni pasadas." style="shape=note;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="470" width="330" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="edge0" value="" edge="1" parent="1" source="v0" target="v1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" value="" edge="1" parent="1" source="v1" target="v2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" value="" edge="1" parent="1" source="v2" target="v3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3" value="" edge="1" parent="1" source="v3" target="v4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" value="" edge="1" parent="1" source="v4" target="v5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge5" value="No" edge="1" parent="1" source="v5" target="v6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge6" value="" edge="1" parent="1" source="v6" target="v10" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge7" value="Sí" edge="1" parent="1" source="v5" target="v7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge8" value="" edge="1" parent="1" source="v7" target="v8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge9" value="" edge="1" parent="1" source="v8" target="v9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge10" value="" edge="1" parent="1" source="v9" target="v10" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="DA-17 Recordatorios manuales" id="DA-17">
+    <mxGraphModel grid="1" page="1" pageWidth="1600" pageHeight="2400">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="DA-17 Recordatorios manuales" style="text;html=1;fontSize=22;fontStyle=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="1200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="refs" value="CU-RS-17 a 20 | HU-RS-08 | RF-RS-09 | CA-15" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#aaaaaa;align=left;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="65" width="1200" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="v0" value="Inicio" style="ellipse;fillColor=#666666;fontColor=#ffffff;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="150" width="90" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="v1" value="Sistema: desde 00:00 local del día anterior, buscar ocurrencias confirmadas futuras" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="230" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v2" value="Crear un aviso por contacto sin duplicar; recuperar ejecuciones omitidas" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="350" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v3" value="Admin autorizado: consultar pendientes/atrasados o corregir marca errónea antes del inicio" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="470" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v4" value="¿Vigente y turno no cancelado?" style="rhombus;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="590" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v5" value="Vencer al inicio o cancelar si turno cancelado" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="800" y="590" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v6" value="Preparar mensaje vigente: fecha, hora, cancha, precio" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="710" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v7" value="Abrir WhatsApp o copiar texto; no cambiar estado" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="830" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v8" value="¿Admin declara envío antes del inicio?" style="rhombus;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="950" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v9" value="Mantener pendiente; atrasado desde día del turno" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="800" y="950" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v10" value="Registrar marca y fecha por contacto; permitir corrección autorizada antes del inicio con antecedente" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="1070" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v11" value="Fin" style="ellipse;fillColor=#666666;fontColor=#ffffff;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="1190" width="90" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="v12" value="Marca manual no acredita recepción ni lectura. No envío automático. Teléfono inválido: corregir antes de enviar.&#10;DRS-02: aviso de precio independiente; conservar envíos. DRS-06: actualizar destinatarios futuros; conservar historial de teléfonos y envíos. Propuesta: sustituir avisos pendientes del contacto reemplazado sin borrar antecedentes." style="shape=note;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="350" width="330" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="edge0" value="" edge="1" parent="1" source="v0" target="v1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" value="" edge="1" parent="1" source="v1" target="v2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" value="" edge="1" parent="1" source="v2" target="v3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3" value="" edge="1" parent="1" source="v3" target="v4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" value="No" edge="1" parent="1" source="v4" target="v5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge5" value="" edge="1" parent="1" source="v5" target="v11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge6" value="Sí" edge="1" parent="1" source="v4" target="v6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge7" value="" edge="1" parent="1" source="v6" target="v7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge8" value="" edge="1" parent="1" source="v7" target="v8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge9" value="No" edge="1" parent="1" source="v8" target="v9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge10" value="" edge="1" parent="1" source="v9" target="v3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge11" value="Sí" edge="1" parent="1" source="v8" target="v10" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge12" value="" edge="1" parent="1" source="v10" target="v11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      <mxCell id="drs03" value="Corrección antes del inicio: volver a pendiente" edge="1" parent="1" source="v10" target="v3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

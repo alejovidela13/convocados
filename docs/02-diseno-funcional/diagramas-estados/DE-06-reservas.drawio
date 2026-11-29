@@ -1,0 +1,159 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram name="DE-06 Reserva" id="DE-06">
+    <mxGraphModel grid="1" page="1" pageWidth="1600" pageHeight="2400">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="DE-06 Reserva" style="text;html=1;fontSize=22;fontStyle=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="1200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="refs" value="CU-RS-02/03/07/08/09/12/21/22/25 | RF-RS-01/02/06/08/10/11/12" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#aaaaaa;align=left;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="65" width="1200" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="v0" value="Inicio" style="ellipse;fillColor=#666666;fontColor=#ffffff;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="150" width="90" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="v1" value="Pendiente" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="300" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v2" value="Confirmada" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="550" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v3" value="Rechazada" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="800" y="550" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v4" value="Vencida" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="550" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v5" value="Cancelada" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="800" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v6" value="Confirmada pasada conserva estado. Bloqueo no rechaza pendiente; no reactivar terminales. Cancelación vinculada cancela partido.&#10;DRS-01: incluye otros establecimientos del mismo titular registrado. DRS-04: no cancelar desde el inicio." style="shape=note;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="950" width="330" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="edge0" value="Solicitud web" edge="1" parent="1" source="v0" target="v1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" value="Manual o serie validada" edge="1" parent="1" source="v0" target="v2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" value="Admin confirma antes de inicio" edge="1" parent="1" source="v1" target="v2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3" value="Rechazo manual / incompatibilidad física / titular superpuesto" edge="1" parent="1" source="v1" target="v3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" value="Inicio alcanzado" edge="1" parent="1" source="v1" target="v4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge5" value="Cancelación antes de inicio" edge="1" parent="1" source="v1" target="v5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge6" value="Cancelación antes de inicio" edge="1" parent="1" source="v2" target="v5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge7" value="Bloqueo temporal" edge="1" parent="1" source="v1" target="v1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="DE-07 Serie semanal" id="DE-07">
+    <mxGraphModel grid="1" page="1" pageWidth="1600" pageHeight="2400">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="DE-07 Serie semanal" style="text;html=1;fontSize=22;fontStyle=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="1200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="refs" value="CU-RS-11 a 16 | RF-RS-05/07/08" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#aaaaaa;align=left;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="65" width="1200" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="v0" value="Inicio" style="ellipse;fillColor=#666666;fontColor=#ffffff;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="150" width="90" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="v1" value="Activa" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="350" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v2" value="Finalizada por vigencia" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="650" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v3" value="Cancelada para fechas futuras" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="800" y="650" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v4" value="Estados conceptuales. Creación fallida no persiste serie. Renovar crea otra serie; no altera anterior. Aviso 7 días antes.&#10;DRS-05: conservar historial. Cancelación explícita de serie conserva su estado propio. DRS-02/06: conservar envíos anteriores; aviso de precio independiente." style="shape=note;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="850" width="330" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="edge0" value="Todas las fechas confirmadas en transacción" edge="1" parent="1" source="v0" target="v1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" value="Cancelar fecha si quedan futuras / actualizar precio o contactos futuros" edge="1" parent="1" source="v1" target="v1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" value="Fin de vigencia" edge="1" parent="1" source="v1" target="v2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3" value="Cancelar futuras" edge="1" parent="1" source="v1" target="v3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      <mxCell id="drs05state" value="Finalizada anticipadamente" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="650" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="drs05" value="Últimas ocurrencias futuras canceladas individualmente" edge="1" parent="1" source="v1" target="drs05state" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="DE-08 Recordatorio" id="DE-08">
+    <mxGraphModel grid="1" page="1" pageWidth="1600" pageHeight="2400">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="DE-08 Recordatorio" style="text;html=1;fontSize=22;fontStyle=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="1200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="refs" value="CU-RS-17 a 20 | HU-RS-08 | RF-RS-09" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#aaaaaa;align=left;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="65" width="1200" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="v0" value="Inicio" style="ellipse;fillColor=#666666;fontColor=#ffffff;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="150" width="90" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="v1" value="Pendiente" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="300" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v2" value="Enviado declarado" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="550" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v3" value="Vencido" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="550" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v4" value="Cancelado" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="800" y="550" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v5" value="Atrasado es condición temporal de pendiente, no envío. Enviado conserva historial; abrir WhatsApp no prueba envío.&#10;DRS-02: cambio de precio no reinicia envío; aviso independiente. DRS-06: conservar destinatario histórico; propuesta: cancelar pendiente sustituido y generar otro para nuevo contacto cuando corresponda." style="shape=note;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="400" y="750" width="330" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="edge0" value="Generar por contacto" edge="1" parent="1" source="v0" target="v1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" value="Abrir WhatsApp / copiar / día del turno" edge="1" parent="1" source="v1" target="v1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" value="Marca manual antes del inicio" edge="1" parent="1" source="v1" target="v2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3" value="Inicio alcanzado" edge="1" parent="1" source="v1" target="v3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" value="Ocurrencia cancelada / contacto sustituido (propuesta)" edge="1" parent="1" source="v1" target="v4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      <mxCell id="drs03" value="Corregir marca antes del inicio [turno confirmado y contacto vigente]; guardar antecedente" edge="1" parent="1" source="v2" target="v1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
