@@ -1,0 +1,149 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="DA-13" name="DA-13 Importación del catálogo JSON">
+    <mxGraphModel page="1" pageWidth="1500" pageHeight="2400" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="DA-13 — Importación del catálogo JSON de canchas" style="text;align=left;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="15" width="1400" height="40" />
+        </mxCell>
+        <mxCell id="trace" value="CU-CA-08 | HU-CA-03 | RF-CA-01 | CA-27 | Contexto: RF-CA-02. Versión 1.0 — decisiones DCA-01 a DCA-05 incorporadas" style="text;align=left;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="60" width="1400" height="50" />
+        </mxCell>
+        <mxCell id="i" value="" style="ellipse;fillColor=#222222;strokeColor=#222222;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="585" y="125" width="30" height="30" />
+        </mxCell>
+        <mxCell id="a" value="Gestor: iniciar importación y seleccionar archivo" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="410" y="180" width="380" height="70" />
+        </mxCell>
+        <mxCell id="b" value="¿Gestor autorizado?" style="rhombus;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="410" y="280" width="380" height="100" />
+        </mxCell>
+        <mxCell id="c" value="Sistema: leer JSON y validar estructura general" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="410" y="410" width="380" height="70" />
+        </mxCell>
+        <mxCell id="d" value="¿Archivo legible y compatible?" style="rhombus;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="410" y="510" width="380" height="100" />
+        </mxCell>
+        <mxCell id="e" value="Sistema: normalizar nombres, localidades, superficies y modalidades; validar campos y coordenadas" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="410" y="640" width="380" height="100" />
+        </mxCell>
+        <mxCell id="g" value="Sistema: comparar establecimientos y canchas por separado; clasificar nuevos, existentes, inválidos y coincidencias ambiguas, incluidos duplicados del archivo" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="360" y="770" width="480" height="100" />
+        </mxCell>
+        <mxCell id="h" value="Gestor: revisar coincidencias ambiguas. Sistema: omitir existentes, inválidos y ambiguos no resueltos; no modificar datos existentes" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="360" y="900" width="480" height="90" />
+        </mxCell>
+        <mxCell id="j" value="Sistema: previsualizar altas válidas (incluidas canchas nuevas en establecimientos identificados inequívocamente), omitidos y errores" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="360" y="1020" width="480" height="70" />
+        </mxCell>
+        <mxCell id="k" value="¿Gestor confirma importación de altas válidas, aun con errores individuales?" style="rhombus;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="410" y="1120" width="380" height="100" />
+        </mxCell>
+        <mxCell id="l" value="Sistema: revalidar identidad y permisos; persistir altas válidas en transacción. Vincular canchas nuevas a establecimientos inequívocos sin sobrescribir datos" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="360" y="1250" width="480" height="110" />
+        </mxCell>
+        <mxCell id="m" value="¿Persistencia exitosa?" style="rhombus;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="410" y="1390" width="380" height="100" />
+        </mxCell>
+        <mxCell id="o" value="Sistema: confirmar altas. Nuevos establecimientos no adheridos, sin administradores ni reservas internas habilitadas" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="360" y="1520" width="480" height="90" />
+        </mxCell>
+        <mxCell id="p" value="Sistema: emitir informe de altas, omitidos y errores" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="410" y="1650" width="380" height="70" />
+        </mxCell>
+        <mxCell id="z" value="" style="ellipse;shape=doubleEllipse;fillColor=#222222;strokeColor=#222222;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="585" y="1770" width="30" height="30" />
+        </mxCell>
+        <mxCell id="den" value="Denegar operación" style="rounded=1;fillColor=#f8cecc;strokeColor=#b85450;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="930" y="290" width="300" height="70" />
+        </mxCell>
+        <mxCell id="bad" value="Abortar importación; informar error de archivo" style="rounded=1;fillColor=#f8cecc;strokeColor=#b85450;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="930" y="520" width="300" height="80" />
+        </mxCell>
+        <mxCell id="cancel" value="Cancelar sin persistir" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="930" y="1130" width="300" height="70" />
+        </mxCell>
+        <mxCell id="rollback" value="Revertir lote afectado; informar error" style="rounded=1;fillColor=#f8cecc;strokeColor=#b85450;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="930" y="1400" width="300" height="80" />
+        </mxCell>
+        <mxCell id="note" value="DCA-01 a DCA-05: MySQL es fuente operativa. Reimportar no duplica ni modifica registros. Los ausentes del JSON se conservan; desactivación expresa. Las coincidencias ambiguas requieren revisión manual; si no se resuelven, se omiten. No habilitar canchas públicas gratuitas automáticamente. Identidad exacta y tamaño de lote pendientes de diseño técnico." style="text;align=left;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="1860" width="1400" height="120" />
+        </mxCell>
+        <mxCell id="edge-i-a" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="i" target="a">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-a-b" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="a" target="b">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-b-c" value="Sí" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="b" target="c">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-b-den" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="b" target="den">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-c-d" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="c" target="d">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-d-e" value="Sí" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="d" target="e">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-d-bad" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="d" target="bad">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-e-g" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="e" target="g">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-g-h" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="g" target="h">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-h-j" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="h" target="j">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-j-k" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="j" target="k">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-k-l" value="Sí" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="k" target="l">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-k-cancel" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="k" target="cancel">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-l-m" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="l" target="m">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-m-o" value="Sí" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="m" target="o">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-m-rollback" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="m" target="rollback">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-o-p" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="o" target="p">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-rollback-p" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="rollback" target="p">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-p-z" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="p" target="z">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-den-z" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="den" target="z">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-bad-z" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="bad" target="z">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-cancel-z" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="cancel" target="z">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="review" value="Revisión manual: identificar inequívocamente el establecimiento y la cancha. Si persiste la duda, omitir; si se resuelve, reclasificar antes de confirmar." style="rounded=1;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="930" y="770" width="340" height="130" />
+        </mxCell>
+        <mxCell id="review-note" value="Coincidencias ambiguas" style="edgeStyle=orthogonalEdgeStyle;dashed=1;html=1;endArrow=open;" edge="1" parent="1" source="g" target="review">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
