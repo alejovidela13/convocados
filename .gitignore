@@ -32,3 +32,23 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+
+# Convocados - Configuracion y credenciales
+.env.*
+!.env.example
+/secrets/
+*.pem
+*.key
+
+# Respaldos de bases de datos
+/backups/
+*.sql.gz
+
+# Registros de ejecucion
+/logs/
+*.log
+
+# Archivos temporales y compilaciones
+/tmp/
+/bin/
+/dist/
