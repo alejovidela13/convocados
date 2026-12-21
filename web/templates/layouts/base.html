@@ -7,12 +7,13 @@
 
     <meta charset="UTF-8">
 
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
 
     <title>{{.Title}} | {{.AppName}}</title>
 
-    <!-- Inicialización temprana de apariencia -->
+    <!-- Inicialización temprana de la apariencia -->
     <script src="/static/js/theme.js"></script>
 
     <!-- Sistema de diseño -->
@@ -22,18 +23,26 @@
     <link rel="stylesheet" href="/static/css/components.css">
     <link rel="stylesheet" href="/static/css/icons.css">
 
-    <!-- Estilos específicos de páginas -->
-    <link rel="stylesheet" href="/static/css/pages/home.css">
+    <!-- Estilos específicos de cada página -->
+    {{range .Styles}}
+    <link rel="stylesheet" href="{{.}}">
+    {{end}}
 
-    <!-- Diseño responsive general -->
-<link rel="stylesheet" href="/static/css/responsive.css">
+    <!-- Adaptación responsive y utilidades -->
+    <link rel="stylesheet" href="/static/css/responsive.css">
+    <link rel="stylesheet" href="/static/css/utilities.css">
 
-<!-- Clases auxiliares -->
-<link rel="stylesheet" href="/static/css/utilities.css">
+    <!-- Controladores globales -->
+    <script src="/static/js/theme-selector.js" defer></script>
+    <script src="/static/js/navigation.js" defer></script>
+    <script src="/static/js/modal.js" defer></script>
+    <script src="/static/js/toast.js" defer></script>
+    <script src="/static/js/forms.js" defer></script>
 
-    <!-- Controladores de interfaz -->
-<script src="/static/js/theme-selector.js" defer></script>
-<script src="/static/js/navigation.js" defer></script>
+    <!-- Controladores específicos de cada página -->
+    {{range .Scripts}}
+    <script src="{{.}}" defer></script>
+    {{end}}
 
 </head>
 

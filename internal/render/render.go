@@ -15,27 +15,54 @@ type PageData struct {
 	Data    any
 }
 
+// pageConfig define la plantilla y los recursos de una página.
+type pageConfig struct {
+	Template string
+	Styles   []string
+	Scripts  []string
+}
+
+// templateData contiene los datos finales del renderizado.
+type templateData struct {
+	PageData
+	Styles  []string
+	Scripts []string
+}
+
+// page agrupa una plantilla compilada y su configuración.
+type page struct {
+	template *template.Template
+	config   pageConfig
+}
+
 // Renderer administra las plantillas HTML.
 type Renderer struct {
-	templates map[string]*template.Template
+	pages map[string]page
 }
 
 // New carga las plantillas utilizadas por la aplicación.
 func New(root string) (*Renderer, error) {
 	r := &Renderer{
-		templates: make(map[string]*template.Template),
+		pages: make(map[string]page),
 	}
 
-	pages := map[string]string{
-		"home": "public/home.html",
+	// Configuración de las páginas disponibles.
+	configs := map[string]pageConfig{
+		"home": {
+			Template: "public/home.html",
+			Styles: []string{
+				"/static/css/pages/home.css",
+			},
+			Scripts: []string{},
+		},
 	}
 
-	for name, page := range pages {
+	for name, cfg := range configs {
 		files := []string{
 			filepath.Join(root, "layouts", "base.html"),
 			filepath.Join(root, "partials", "header.html"),
 			filepath.Join(root, "partials", "footer.html"),
-			filepath.Join(root, page),
+			filepath.Join(root, cfg.Template),
 			filepath.Join(root, "partials", "theme-selector.html"),
 		}
 
@@ -46,7 +73,10 @@ func New(root string) (*Renderer, error) {
 			)
 		}
 
-		r.templates[name] = tmpl
+		r.pages[name] = page{
+			template: tmpl,
+			config:   cfg,
+		}
 	}
 
 	return r, nil
@@ -59,7 +89,7 @@ func (r *Renderer) Render(
 	name string,
 	data PageData,
 ) error {
-	tmpl, exists := r.templates[name]
+	p, exists := r.pages[name]
 	if !exists {
 		w.Header().Set("Cache-Control", "no-store")
 		http.Error(
@@ -70,10 +100,17 @@ func (r *Renderer) Render(
 		return fmt.Errorf("plantilla no encontrada: %s", name)
 	}
 
+	// Combinar los datos de la página con sus recursos.
+	viewData := templateData{
+		PageData: data,
+		Styles:   p.config.Styles,
+		Scripts:  p.config.Scripts,
+	}
+
 	var buffer bytes.Buffer
 
-	if err := tmpl.ExecuteTemplate(
-		&buffer, "base", data,
+	if err := p.template.ExecuteTemplate(
+		&buffer, "base", viewData,
 	); err != nil {
 		w.Header().Set("Cache-Control", "no-store")
 		http.Error(
