@@ -1,0 +1,157 @@
+
+{{define "header"}}
+
+<header class="site-header" data-public-header>
+
+    <div class="container header-inner">
+
+        <!-- IDENTIDAD DE LA PLATAFORMA -->
+
+        <a href="/" class="brand">
+            {{.AppName}}
+        </a>
+
+
+        <!-- CONTROLES PARA CELULARES -->
+
+        <div class="header-mobile-controls">
+
+            <button
+                type="button"
+                class="btn btn-ghost btn-icon nav-toggle"
+                aria-label="Abrir menú de navegación"
+                aria-expanded="false"
+                aria-controls="public-navigation"
+                data-nav-toggle
+                hidden>
+
+                <!-- Icono de menú -->
+
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    data-nav-icon="menu">
+
+                    <path d="M4 6h16"></path>
+                    <path d="M4 12h16"></path>
+                    <path d="M4 18h16"></path>
+
+                </svg>
+
+                <!-- Icono de cierre -->
+
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    data-nav-icon="close"
+                    hidden>
+
+                    <path d="m18 6-12 12"></path>
+                    <path d="m6 6 12 12"></path>
+
+                </svg>
+
+            </button>
+
+        </div>
+
+
+        <!-- NAVEGACIÓN PÚBLICA -->
+
+        <nav
+            id="public-navigation"
+            class="public-navigation"
+            aria-label="Navegación principal"
+            data-public-navigation>
+
+            <ul class="public-nav-links">
+
+                <li>
+
+                    <a
+                        href="/"
+                        class="public-nav-link is-active"
+                        aria-current="page">
+
+                        Inicio
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <span
+                        class="public-nav-link is-disabled"
+                        aria-disabled="true">
+
+                        Explorar partidos
+
+                    </span>
+
+                </li>
+
+                <li>
+
+                    <span
+                        class="public-nav-link is-disabled"
+                        aria-disabled="true">
+
+                        Explorar canchas
+
+                    </span>
+
+                </li>
+
+            </ul>
+
+
+            <!-- ACCIONES DE USUARIO -->
+
+            <div class="public-nav-actions">
+
+                {{template "theme-selector" .}}
+
+                <button
+                    type="button"
+                    class="btn btn-outline"
+                    disabled>
+
+                    Iniciar sesión
+
+                </button>
+
+                <button
+                    type="button"
+                    class="btn btn-primary"
+                    disabled>
+
+                    Registrarme
+
+                </button>
+
+            </div>
+
+        </nav>
+
+    </div>
+
+</header>
+
+{{end}}

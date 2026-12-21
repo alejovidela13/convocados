@@ -1,0 +1,135 @@
+
+{{define "theme-selector"}}
+
+<details class="theme-selector" data-theme-selector>
+
+    <summary
+        class="btn btn-ghost theme-trigger"
+        aria-label="Cambiar apariencia"
+        title="Cambiar apariencia">
+
+        <svg
+            class="theme-trigger-icon"
+            data-theme-icon="light"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+            hidden>
+
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42
+                     M17.65 17.65l1.42 1.42M2 12h2M20 12h2
+                     M4.93 19.07l1.42-1.42
+                     M17.65 6.35l1.42-1.42"/>
+
+        </svg>
+
+        <svg
+            class="theme-trigger-icon"
+            data-theme-icon="dark"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+            hidden>
+
+            <path d="M20.9 13.35A9 9 0 0 1 10.65 3.1
+                     9 9 0 1 0 20.9 13.35Z"/>
+
+        </svg>
+
+        <svg
+            class="theme-trigger-icon"
+            data-theme-icon="auto"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true">
+
+            <rect x="2" y="3" width="20" height="14" rx="2"/>
+            <path d="M8 21h8M12 17v4"/>
+
+        </svg>
+
+        <svg
+            class="theme-chevron"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true">
+
+            <path d="m6 9 6 6 6-6"/>
+
+        </svg>
+
+    </summary>
+
+    <div
+        class="theme-menu"
+        role="group"
+        aria-label="Preferencias de apariencia">
+
+        <p class="theme-menu-title">
+            Apariencia
+        </p>
+
+        <button
+            type="button"
+            class="theme-option"
+            data-theme-option="light"
+            aria-pressed="false">
+
+            <span>Claro</span>
+
+            <span class="theme-option-check"
+                  aria-hidden="true">✓</span>
+
+        </button>
+
+        <button
+            type="button"
+            class="theme-option"
+            data-theme-option="dark"
+            aria-pressed="false">
+
+            <span>Oscuro</span>
+
+            <span class="theme-option-check"
+                  aria-hidden="true">✓</span>
+
+        </button>
+
+        <button
+            type="button"
+            class="theme-option"
+            data-theme-option="auto"
+            aria-pressed="true">
+
+            <span>Automático</span>
+
+            <span class="theme-option-check"
+                  aria-hidden="true">✓</span>
+
+        </button>
+
+    </div>
+
+</details>
+
+{{end}}

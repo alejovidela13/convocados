@@ -1,0 +1,138 @@
+
+/* ========================================
+   CONVOCADOS - DISEÑO RESPONSIVE GENERAL
+   ======================================== */
+
+/*
+   Metodología: Mobile First.
+
+   Breakpoints:
+   576px  - Celulares grandes.
+   768px  - Tablets.
+   1024px - Computadoras.
+   1280px - Pantallas grandes.
+*/
+
+
+/* ========================================
+   CELULARES GRANDES
+   ======================================== */
+
+@media (min-width: 576px) {
+
+    .container {
+        padding-inline: var(--space-6);
+    }
+
+    .grid-2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* ========================================
+   TABLETS
+   ======================================== */
+
+@media (min-width: 768px) {
+
+    /* Contenedores */
+
+    .container {
+        padding-inline: var(--space-8);
+    }
+
+    .section {
+        padding-block: var(--space-16);
+    }
+
+    /* Cuadrículas */
+
+    .grid-3,
+    .grid-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* Formularios */
+
+    .form-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* ========================================
+   COMPUTADORAS
+   ======================================== */
+
+@media (min-width: 1024px) {
+
+    /* Cuadrículas */
+
+    .grid-3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .grid-4 {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    /* Encabezados de sección */
+
+    .section-header {
+        margin-bottom: var(--space-8);
+    }
+
+}
+
+
+/* ========================================
+   PANTALLAS GRANDES
+   ======================================== */
+
+@media (min-width: 1280px) {
+
+    .container {
+        padding-inline: var(--space-8);
+    }
+
+}
+
+
+/* ========================================
+   PANTALLAS PEQUEÑAS
+   ======================================== */
+
+@media (max-width: 575px) {
+
+    /* Secciones */
+
+    .section {
+        padding-block: var(--space-8);
+    }
+
+    /* Acciones de formularios */
+
+    .form-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .form-actions .btn {
+        width: 100%;
+    }
+
+    /* Acciones de ventanas modales */
+
+    .modal-footer {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .modal-footer .btn {
+        width: 100%;
+    }
+
+}

@@ -1,0 +1,220 @@
+
+/* ========================================
+   CONVOCADOS - SISTEMA DE DISEÑO
+   Variables globales
+   ======================================== */
+
+:root {
+
+    /* Colores de identidad */
+    --color-brand-primary: #2563EB;
+    --color-brand-secondary: #38BDF8;
+    --color-brand-dark: #0F172A;
+
+    /* Colores del tema claro */
+    --color-primary: #2563EB;
+    --color-primary-hover: #1D4ED8;
+    --color-secondary: #38BDF8;
+
+    --color-background: #F1F5F9;
+    --color-surface: #FFFFFF;
+
+    --color-text: #0F172A;
+    --color-text-muted: #475569;
+    --color-text-on-primary: #FFFFFF;
+
+    --color-border: #CBD5E1;
+
+    /* Colores semánticos */
+    --color-success: #16A34A;
+    --color-warning: #D97706;
+    --color-danger: #DC2626;
+    --color-info: #2563EB;
+    --color-neutral: #64748B;
+
+    /* Tipografía */
+    --font-family: "Inter", system-ui, sans-serif;
+
+    --font-size-xs: 0.75rem;
+    --font-size-sm: 0.875rem;
+    --font-size-base: 1rem;
+    --font-size-h3: 1.25rem;
+    --font-size-h2: 1.5rem;
+    --font-size-h1: 1.75rem;
+    --font-size-brand: 2rem;
+
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --font-weight-extrabold: 800;
+
+    --line-height-normal: 1.5;
+    --line-height-heading: 1.2;
+
+    /* Espaciados */
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-6: 1.5rem;
+    --space-8: 2rem;
+    --space-12: 3rem;
+    --space-16: 4rem;
+
+    /* Bordes redondeados */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-xl: 16px;
+    --radius-full: 9999px;
+
+    /* Dimensiones */
+    --header-height: 64px;
+    --sidebar-width: 256px;
+    --sidebar-compact-width: 72px;
+    --control-min-height: 44px;
+    --container-max-width: 1200px;
+
+    /* Sombras */
+    --shadow-sm: 0 1px 2px rgb(15 23 42 / 0.08);
+    --shadow-md: 0 4px 12px rgb(15 23 42 / 0.10);
+    --shadow-lg: 0 12px 24px rgb(15 23 42 / 0.12);
+
+    /* Transiciones */
+    --transition-fast: 150ms ease;
+    --transition-normal: 250ms ease;
+
+    /* Capas */
+    --z-header: 100;
+    --z-sidebar: 200;
+    --z-overlay: 300;
+    --z-modal: 400;
+    --z-toast: 500;
+}
+
+/* ========================================
+   SUPERFICIES Y COLORES SEMÁNTICOS
+   ======================================== */
+
+:root {
+    /* Positivo */
+    --color-success-soft: #DCFCE7;
+    --color-success-text: #166534;
+    --color-success-border: #86EFAC;
+
+    /* Advertencia */
+    --color-warning-soft: #FEF3C7;
+    --color-warning-text: #92400E;
+    --color-warning-border: #FCD34D;
+
+    /* Negativo */
+    --color-danger-soft: #FEE2E2;
+    --color-danger-text: #991B1B;
+    --color-danger-border: #FCA5A5;
+
+    /* Informativo */
+    --color-info-soft: #DBEAFE;
+    --color-info-text: #1E40AF;
+    --color-info-border: #93C5FD;
+
+    /* Neutral */
+    --color-neutral-soft: #E2E8F0;
+    --color-neutral-text: #475569;
+    --color-neutral-border: #CBD5E1;
+}
+/* ========================================
+   MODALES Y NOTIFICACIONES
+   ======================================== */
+
+:root {
+    --color-overlay: rgb(15 23 42 / 0.65);
+
+    --modal-max-width: 480px;
+    --modal-lg-max-width: 720px;
+
+    --toast-max-width: 400px;
+}
+
+/* ========================================
+   APARIENCIA CLARA Y OSCURA
+   ======================================== */
+
+/* Variables adicionales del modo claro */
+:root {
+    color-scheme: light;
+
+    --color-brand-text: #2563EB;
+
+    --color-danger-action: #DC2626;
+    --color-danger-action-hover: #B91C1C;
+}
+
+/* Modo oscuro */
+:root[data-theme="dark"] {
+    color-scheme: dark;
+
+    /* Marca */
+    --color-brand-text: #F8FAFC;
+
+    /* Colores principales */
+    --color-primary: #60A5FA;
+    --color-primary-hover: #93C5FD;
+    --color-secondary: #38BDF8;
+
+    /* Superficies */
+    --color-background: #0F172A;
+    --color-surface: #1E293B;
+
+    /* Textos */
+    --color-text: #F8FAFC;
+    --color-text-muted: #94A3B8;
+    --color-text-on-primary: #0F172A;
+
+    /* Bordes */
+    --color-border: #475569;
+
+    /* Colores semánticos */
+    --color-success: #4ADE80;
+    --color-warning: #FBBF24;
+    --color-danger: #F87171;
+    --color-info: #60A5FA;
+    --color-neutral: #94A3B8;
+
+    /* Positivo */
+    --color-success-soft: #14532D;
+    --color-success-text: #BBF7D0;
+    --color-success-border: #166534;
+
+    /* Advertencia */
+    --color-warning-soft: #451A03;
+    --color-warning-text: #FDE68A;
+    --color-warning-border: #92400E;
+
+    /* Negativo */
+    --color-danger-soft: #450A0A;
+    --color-danger-text: #FECACA;
+    --color-danger-border: #991B1B;
+
+    /* Informativo */
+    --color-info-soft: #172554;
+    --color-info-text: #BFDBFE;
+    --color-info-border: #1E40AF;
+
+    /* Neutral */
+    --color-neutral-soft: #334155;
+    --color-neutral-text: #CBD5E1;
+    --color-neutral-border: #475569;
+
+    /* Acciones destructivas */
+    --color-danger-action: #DC2626;
+    --color-danger-action-hover: #B91C1C;
+
+    /* Sombras */
+    --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.25);
+    --shadow-md: 0 4px 12px rgb(0 0 0 / 0.30);
+    --shadow-lg: 0 12px 24px rgb(0 0 0 / 0.40);
+
+    /* Fondo de modales */
+    --color-overlay: rgb(0 0 0 / 0.75);
+}

@@ -1,0 +1,143 @@
+
+{{define "footer"}}
+
+<footer class="site-footer">
+
+    <div class="container footer-inner">
+
+        <div class="footer-main">
+
+            <!-- IDENTIDAD DE LA PLATAFORMA -->
+
+            <div class="footer-brand">
+
+                <a href="/" class="brand">
+                    {{.AppName}}
+                </a>
+
+                <p class="footer-description">
+                    Organizá partidos, encontrá jugadores
+                    y descubrí canchas.
+                    El fútbol nos conecta.
+                </p>
+
+                <p class="footer-location">
+                    Mendoza, Argentina.
+                </p>
+
+            </div>
+
+
+            <!-- NAVEGACIÓN -->
+
+            <div class="footer-group">
+
+                <h2 class="footer-heading">
+                    Plataforma
+                </h2>
+
+                <ul class="footer-links">
+
+                    <li>
+                        <a href="/">Inicio</a>
+                    </li>
+
+                    <li>
+                        <span class="footer-link-disabled">
+                            Explorar partidos
+                        </span>
+                    </li>
+
+                    <li>
+                        <span class="footer-link-disabled">
+                            Explorar canchas
+                        </span>
+                    </li>
+
+                    <li>
+                        <span class="footer-link-disabled">
+                            Crear partido
+                        </span>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- CUENTA DE USUARIO -->
+
+            <div class="footer-group">
+
+                <h2 class="footer-heading">
+                    Mi cuenta
+                </h2>
+
+                <ul class="footer-links">
+
+                    <li>
+                        <span class="footer-link-disabled">
+                            Iniciar sesión
+                        </span>
+                    </li>
+
+                    <li>
+                        <span class="footer-link-disabled">
+                            Registrarme
+                        </span>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- INFORMACIÓN LEGAL -->
+
+            <div class="footer-group">
+
+                <h2 class="footer-heading">
+                    Información
+                </h2>
+
+                <ul class="footer-links">
+
+                    <li>
+                        <span class="footer-link-disabled">
+                            Términos y condiciones
+                        </span>
+                    </li>
+
+                    <li>
+                        <span class="footer-link-disabled">
+                            Política de privacidad
+                        </span>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+
+        <!-- SECCIÓN INFERIOR -->
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; {{.AppName}}.
+                Todos los derechos reservados.
+            </p>
+
+            <p>
+                Hecho para quienes disfrutan del fútbol.
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+{{end}}

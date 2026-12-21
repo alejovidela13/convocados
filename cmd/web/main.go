@@ -14,6 +14,7 @@ import (
 	"github.com/alejovidela13/convocados/internal/config"
 	"github.com/alejovidela13/convocados/internal/database"
 	"github.com/alejovidela13/convocados/internal/middleware"
+	"github.com/alejovidela13/convocados/internal/render"
 	"github.com/alejovidela13/convocados/internal/routes"
 )
 
@@ -68,8 +69,14 @@ func run(logger *slog.Logger) error {
 		"base_de_datos", cfg.DB.Name,
 	)
 
-	// 4. Configurar las rutas de la aplicación.
-	handler := routes.New(db, logger)
+	renderer, err := render.New("web/templates")
+	if err != nil {
+		return fmt.Errorf("inicializar plantillas HTML: %w", err)
+	}
+
+	logger.Info("Plantillas HTML cargadas correctamente")
+
+	handler := routes.New(db, logger, renderer, cfg.App.Name)
 
 	// Aplicar los middlewares.
 	handler = middleware.SecurityHeaders(handler)

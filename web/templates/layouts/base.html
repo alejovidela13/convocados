@@ -1,0 +1,59 @@
+
+{{define "base"}}
+<!DOCTYPE html>
+<html lang="es-AR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>{{.Title}} | {{.AppName}}</title>
+
+    <!-- Inicialización temprana de apariencia -->
+    <script src="/static/js/theme.js"></script>
+
+    <!-- Sistema de diseño -->
+    <link rel="stylesheet" href="/static/css/tokens.css">
+    <link rel="stylesheet" href="/static/css/base.css">
+    <link rel="stylesheet" href="/static/css/layout.css">
+    <link rel="stylesheet" href="/static/css/components.css">
+    <link rel="stylesheet" href="/static/css/icons.css">
+
+    <!-- Estilos específicos de páginas -->
+    <link rel="stylesheet" href="/static/css/pages/home.css">
+
+    <!-- Diseño responsive general -->
+<link rel="stylesheet" href="/static/css/responsive.css">
+
+<!-- Clases auxiliares -->
+<link rel="stylesheet" href="/static/css/utilities.css">
+
+    <!-- Controladores de interfaz -->
+<script src="/static/js/theme-selector.js" defer></script>
+<script src="/static/js/navigation.js" defer></script>
+
+</head>
+
+<body>
+
+    <a href="#main-content" class="skip-link">
+        Ir al contenido principal
+    </a>
+
+    {{template "header" .}}
+
+    <main id="main-content" tabindex="-1">
+
+        {{template "content" .}}
+
+    </main>
+
+    {{template "footer" .}}
+
+</body>
+
+</html>
+{{end}}
